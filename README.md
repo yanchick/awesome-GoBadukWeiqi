@@ -48,3 +48,4 @@
 * [web-go-board](https://chrome.google.com/webstore/detail/web-go-board/cdmhoehokaoghadonjfdbhieajggfbmd) - Chrome extension for viewing SGF
 * [web-gobaduk-board](https://addons.mozilla.org/ru/firefox/addon/web-gobaduk-board/)  - Firefox  extension for viewing SGF
 * [gofish] (https://github.com/fohristiwhirl/gofish) -  Tkiner based sgf viewer/editor
+* [Go Kifu](https://go-kifu.com) - free SGF to printable PDF/EPUB converter + pro game library
