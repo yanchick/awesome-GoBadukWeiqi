@@ -33,7 +33,8 @@
 * [leela] (http://www.sjeng.org/leela.html) - strong Go playing program
 * [Leben] (https://github.com/stephenmartindale/kgs-leben) - Leben  Bot
 * [AlphaGo] (https://github.com/tempbottle/AlphaGo) - AlphaGo bot (not from DeepMind)
- 
+* [go9x9-zero-data-500kb](https://github.com/AIalix/go9x9-zero-data-500kb) - Single-file pure Python+NumPy 9×9 Go engines (100KB–500KB) trained with zero external data, plus a [playable HTML5 trial edition](https://aialix.github.io/go9x9-zero-data-500kb/).
+   
 # Go books
 * [81 Little Lions (9x9 intro)] (http://cdn.online-go.com/81_little_lions.pdf) 
 * [River Mountain Go 2 (20k-8k)](http://tigersmouth.org/downloads/RiverMtnGo-20k-8k.pdf) 
